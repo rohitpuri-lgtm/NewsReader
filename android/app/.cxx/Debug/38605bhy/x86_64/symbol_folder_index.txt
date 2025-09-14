@@ -1,0 +1,1 @@
+/Users/rohitpuri/Documents/NewsApp/android/app/build/intermediates/cxx/Debug/38605bhy/obj/x86_64
